@@ -22,7 +22,10 @@
             "input": "apps/spamain/public"
           }
         ],
-        "styles": ["apps/spamain/src/styles.scss"]
+        "styles": [
+          "apps/spamain/src/styles.scss",
+          "dist/libs/app-main-style/style.css"
+        ]
       },
       "configurations": {
         "production": {
