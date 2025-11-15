@@ -4,8 +4,8 @@
   "license": "MIT",
   "scripts": {},
   "private": true,
-  "dependencies": {},
   "devDependencies": {
+    "@nx/angular": "^22.0.3",
     "@nx/js": "22.0.3",
     "@nx/workspace": "22.0.3",
     "nx": "22.0.3"
