@@ -1,9 +1,24 @@
 {
-  "$schema": "https://json-schema.org/schema",
   "version": 2,
-  "title": "BuildScss executor",
-  "description": "",
+  "title": "BuildScss Executor",
+  "description": "Compila um arquivo SCSS de entrada para um artefato CSS de saída.",
   "type": "object",
-  "properties": {},
-  "required": []
+  "properties": {
+    "main": {
+      "type": "string",
+      "description": "O caminho do arquivo de entrada SCSS (ponto de entrada)."
+    },
+    "outputPath": {
+      "type": "string",
+      "description": "O caminho do artefato CSS de saída."
+    },
+    "assets": {
+      "type": "array",
+      "description": "Lista de assets (ex: fontes, imagens) para copiar.",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": ["main", "outputPath"]
 }
