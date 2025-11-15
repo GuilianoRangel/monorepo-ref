@@ -1,0 +1,9 @@
+{
+  "name": "storebook-space",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/storebook-space/src",
+  "projectType": "library",
+  "tags": [],
+  "// targets": "to see all targets run: nx show project storebook-space --web",
+  "targets": {}
+}

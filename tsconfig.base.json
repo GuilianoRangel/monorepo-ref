@@ -14,7 +14,9 @@
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
-    "paths": {}
+    "paths": {
+      "@monorepo-app/storebook-space": ["apps/storebook-space/src/index.ts"]
+    }
   },
   "exclude": ["node_modules", "tmp"]
 }
