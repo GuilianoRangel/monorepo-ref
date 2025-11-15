@@ -1,0 +1,9 @@
+{
+  "executors": {
+    "build-scss": {
+      "implementation": "./executors/build-scss/build-scss",
+      "schema": "./executors/build-scss/schema.json",
+      "description": "build-scss executor"
+    }
+  }
+}
