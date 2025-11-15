@@ -17,6 +17,7 @@
     "@nx/eslint-plugin": "22.0.3",
     "@nx/jest": "22.0.3",
     "@nx/js": "22.0.3",
+    "@nx/plugin": "^22.0.3",
     "@nx/storybook": "^22.0.3",
     "@nx/web": "22.0.3",
     "@nx/workspace": "22.0.3",
