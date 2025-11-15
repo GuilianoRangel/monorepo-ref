@@ -18,7 +18,7 @@
       "@monorepo-app/storebook-space": ["apps/storebook-space/src/index.ts"],
       "@monorepo-app/ui": ["libs/ui/src/index.ts"],
       "@monorepo-app/app-main-style": ["libs/app-main-style/src/index.ts"],
-      "@monorepo-app/internal-tools": ["lib/internal-tools/src/index.ts"]
+      "@monorepo-app/internal-tools": ["libs/internal-tools/src/index.ts"]
     }
   },
   "exclude": ["node_modules", "tmp"]

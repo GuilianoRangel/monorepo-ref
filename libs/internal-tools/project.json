@@ -1,7 +1,7 @@
 {
   "name": "internal-tools",
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
-  "sourceRoot": "lib/internal-tools/src",
+  "sourceRoot": "libs/internal-tools/src",
   "projectType": "library",
   "tags": [],
   "targets": {
@@ -9,27 +9,27 @@
       "executor": "@nx/js:tsc",
       "outputs": ["{options.outputPath}"],
       "options": {
-        "outputPath": "dist/lib/internal-tools",
-        "main": "lib/internal-tools/src/index.ts",
-        "tsConfig": "lib/internal-tools/tsconfig.lib.json",
+        "outputPath": "dist/libs/internal-tools",
+        "main": "libs/internal-tools/src/index.ts",
+        "tsConfig": "libs/internal-tools/tsconfig.lib.json",
         "assets": [
           {
-            "input": "./lib/internal-tools/src",
+            "input": "./libs/internal-tools/src",
             "glob": "**/!(*.ts)",
             "output": "./src"
           },
           {
-            "input": "./lib/internal-tools/src",
+            "input": "./libs/internal-tools/src",
             "glob": "**/*.d.ts",
             "output": "./src"
           },
           {
-            "input": "./lib/internal-tools",
+            "input": "./libs/internal-tools",
             "glob": "generators.json",
             "output": "."
           },
           {
-            "input": "./lib/internal-tools",
+            "input": "./libs/internal-tools",
             "glob": "executors.json",
             "output": "."
           }
