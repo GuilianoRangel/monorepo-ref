@@ -5,5 +5,17 @@
   "projectType": "library",
   "tags": [],
   "// targets": "to see all targets run: nx show project app-main-style --web",
-  "targets": {}
+  "targets": {
+    "build": {
+      "executor": "@monorepo-app/internal-tools:build-scss",
+      "outputs":[],
+      "options": {
+        "main": "libs/app-main-style/src/lib/index.scss",
+        "outputPath": "dist/libs/app-main-style/style.css",
+        "// assents": "Exemplo de como adicionar assets (ex: fontes) se necessário \"libs/app-main-style/src/assets\"",
+        "assets": [
+        ]
+      }
+    }
+  }
 }

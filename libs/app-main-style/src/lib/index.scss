@@ -1,5 +1,5 @@
 // 1. Importar funções primeiro (Obrigatório para customização)
-@import "node_modules/bootstrap/scss/functions";
+@import "bootstrap/scss/functions";
 
 // 2. Importar nossas variáveis customizadas (Ex: _variables.scss)
 //    Isso substitui os!default do Bootstrap
@@ -7,7 +7,7 @@
 
 // 3. Importar o restante do Bootstrap
 //    (Pode ser o arquivo 'bootstrap.scss' completo ou partes dele)
-@import "node_modules/bootstrap/scss/bootstrap";
+@import "bootstrap/scss/bootstrap";
 
 // 4. Importar nossos overrides e classes customizadas
 @import "overrides";
