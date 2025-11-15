@@ -13,7 +13,7 @@
         "outputPath": "dist/apps/spamain",
         "index": "apps/spamain/src/index.html",
         "main": "apps/spamain/src/main.ts",
-        "polyfills": ["zone.js"],
+        "polyfills": [],
         "tsConfig": "apps/spamain/tsconfig.app.json",
         "inlineStyleLanguage": "scss",
         "assets": [
