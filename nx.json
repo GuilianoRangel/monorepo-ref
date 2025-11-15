@@ -84,6 +84,10 @@
       "options": {
         "targetName": "eslint:lint"
       }
+    },
+    {
+      "plugin": "@monorepo-app/internal-tools",
+      "options": {}
     }
   ]
 }
