@@ -22,7 +22,10 @@
             "input": "apps/storybook-host/public"
           }
         ],
-        "styles": ["apps/storybook-host/src/styles.scss"]
+        "styles": [
+          "apps/storybook-host/src/styles.scss",
+          "dist/libs/app-main-style/style.css"
+        ]
       },
       "configurations": {
         "production": {

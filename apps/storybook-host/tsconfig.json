@@ -21,6 +21,7 @@
   },
   "files": [],
   "include": [],
+  "exclude": ["../**/*.spec.ts"],
   "references": [
     {
       "path": "./tsconfig.app.json"

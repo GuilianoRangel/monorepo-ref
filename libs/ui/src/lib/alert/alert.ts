@@ -8,9 +8,7 @@ import { NgbAlertModule } from '@ng-bootstrap/ng-bootstrap'; // Importa o módul
   standalone: true,
   imports: [CommonModule, NgbAlertModule], // Componente Standalone importa NgbAlertModule
   templateUrl: './alert.html',
-  styleUrl: './alert.scss',
-
-  styleUrls: ['./alert.component.scss'],
+  styleUrls: ['./alert.scss'],
 })
 export class AlertComponent {
   @Input() type: 'success' | 'info' | 'warning' | 'danger' | 'primary' | 'secondary' | 'light' = 'info';
