@@ -1,5 +1,3 @@
-import { fileURLToPath } from "node:url";
-import { dirname } from "node:path";
 import type { StorybookConfig } from '@storybook/angular';
 
 const config: StorybookConfig = {
@@ -7,19 +5,16 @@ const config: StorybookConfig = {
     '../src/app/**/*.@(mdx|stories.@(js|jsx|ts|tsx))',
     '../../../libs/**/*.stories.@(js|jsx|ts|tsx|mdx)'
   ],
-  addons: [getAbsolutePath("@storybook/addon-docs")],
+  addons: [
+    '@storybook/addon-docs',
+    // se quiser, pode adicionar outros aqui depois:
+    // '@storybook/addon-essentials',
+    // '@storybook/addon-interactions',
+  ],
   framework: {
-    name: getAbsolutePath("@storybook/angular"),
+    name: '@storybook/angular',
     options: {},
   },
 };
 
 export default config;
-
-// To customize your webpack configuration you can use the webpackFinal field.
-// Check https://storybook.js.org/docs/react/builders/webpack#extending-storybooks-webpack-config
-// and https://nx.dev/recipes/storybook/custom-builder-configs
-
-function getAbsolutePath(value: string): any {
-  return dirname(fileURLToPath(import.meta.resolve(`${value}/package.json`)));
-}
